@@ -111,10 +111,10 @@ window.addEventListener('scroll', onScroll, { passive: true });
 
 // Typing animation
 const typingTexts = [
-    'Data Scientist',
-    'Machine Learning Engineer',
-    'Data Analyst',
-    'Python Developer',
+    'Full Stack Developer',
+    'AI Solutions Architect',
+    'Next.js & MERN Specialist',
+    'Python & FastAPI Developer',
     'AI Enthusiast'
 ];
 let textIndex = 0;
